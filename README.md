@@ -43,8 +43,7 @@ If you are applying for a Software Engineering position, please complete the app
 
 ## About us
 
-Khaojai IT operates with a clear objective:  
-to establish an infrastructure that propels national businesses into the global landscape through innovation.
+Khaojai IT advises organisations on business, data, machine learning and AI Agents. We start from your goals and the way your team works. Then we build it into software your team uses every day, connected to existing systems and open to review.
 
 For more information, visit:   <a href="https://khaojai.it/" target="_blank" rel="noopener noreferrer">khaojai.it</a>
 
