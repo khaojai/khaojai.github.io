@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./khaojai_cover.png" alt="Khaojai IT" style="max-width: 100%; height: auto;" />
+  <img src="./khaojai_cover.png" alt="Khaojai IT Logo" style="max-width: 100%; height: auto;" />
 </p>
 
 # KHAOJAI IT – Engineering Challenge Center
@@ -43,10 +43,11 @@ If you are applying for a Software Engineering position, please complete the app
 
 ## About us
 
-Khaojai IT is a technology and AI partner that starts with your business. We work from your goals, constraints and day-to-day challenges, then turn complex requirements into clear, practical solutions, from strategy and data to AI and software delivery.
+Khaojai IT operates with a clear objective:  
+to establish an infrastructure that propels national businesses into the global landscape through innovation.
 
 For more information, visit:   <a href="https://khaojai.it/" target="_blank" rel="noopener noreferrer">khaojai.it</a>
 
 ---
 
-© Khaojai IT Co., Ltd. All rights reserved.
+© Khaojai IT — All Rights Reserved
