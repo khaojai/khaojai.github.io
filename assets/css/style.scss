@@ -1,0 +1,20 @@
+---
+---
+
+@import url("https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap");
+@import "{{ site.theme }}";
+
+.markdown-body {
+  font-family: "Prompt", -apple-system, "Segoe UI", sans-serif;
+  color: #181d27;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  color: #0e0e3f;
+}
+
+.markdown-body a {
+  color: #2203c9;
+}
